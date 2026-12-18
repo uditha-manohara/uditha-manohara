@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="banner.svg" alt="Uditha Manohara Prasad — Software Engineer" width="100%"/>
+<img src="banner.svg" alt="Uditha Manohara Prasad — Software Engineer and AI Engineer" width="100%"/>
 
 <p>
 <a href="https://udithamanohara.dev">Portfolio</a> &nbsp;·&nbsp;
@@ -11,114 +11,106 @@
 </p>
 
 <p>
-I design, engineer, and develop software systems that solve real-world problems.<br/>
-My work spans <b>software engineering, artificial intelligence, system architecture, and intelligent automation</b>,<br/>
-with an emphasis on building reliable, secure, and practical technology.
+Software Engineer and Technology Entrepreneur focused on building practical software solutions,<br/>
+intelligent applications, and reliable digital systems.<br/>
+Interested in <b>Artificial Intelligence, Software Engineering, System Architecture, and Automation.</b>
 </p>
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>AI</h3><sub>INTELLIGENT SYSTEMS<br/>APPLIED AI ENGINEERING</sub></td>
-<td align="center" width="25%"><h3>Full-Stack</h3><sub>WEB APPLICATIONS<br/>END-TO-END DEVELOPMENT</sub></td>
+<td align="center" width="25%"><h3>AI Engineering</h3><sub>INTELLIGENT APPLICATIONS<br/>LLMs & AI INTEGRATION</sub></td>
+<td align="center" width="25%"><h3>Development</h3><sub>FULL-STACK ENGINEERING<br/>WEB APPLICATIONS</sub></td>
 <td align="center" width="25%"><h3>Architecture</h3><sub>SYSTEM DESIGN<br/>BACKEND ENGINEERING</sub></td>
-<td align="center" width="25%"><h3>Automation</h3><sub>WORKFLOW ENGINEERING<br/>BUSINESS INTELLIGENCE</sub></td>
+<td align="center" width="25%"><h3>Automation</h3><sub>PROCESS AUTOMATION<br/>SOFTWARE INTEGRATION</sub></td>
 </tr>
 </table>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<h2>Professional Profile</h2>
+<h2>About Me</h2>
 
 <p>
-I'm Uditha Manohara Prasad, a Software Engineer and Technology Entrepreneur focused on engineering meaningful digital solutions and intelligent software systems.
+I'm Uditha Manohara Prasad, a Software Engineer and Technology Entrepreneur from Sri Lanka with an interest in building software that addresses real-world challenges.
 </p>
 
 <p>
-My approach combines software engineering principles, practical problem-solving, and emerging technologies to transform complex requirements into functional, maintainable, and scalable applications. I work across the software development lifecycle, from system architecture and database design to implementation, integration, and deployment.
+My work involves designing and developing software applications, intelligent systems, backend services, and technology-driven solutions. I enjoy working across different areas of software engineering, from understanding requirements and designing system architectures to implementation, integration, and deployment.
 </p>
 
 <p>
-Beyond individual applications, I'm particularly interested in how artificial intelligence, automation, and well-designed software architectures can improve existing systems and create new technological possibilities.
+I'm particularly interested in Artificial Intelligence and its practical applications in software development, intelligent automation, data processing, and business systems. My goal is to combine sound engineering principles with emerging technologies to create useful, secure, and maintainable solutions.
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<h2>Engineering Expertise</h2>
+<h2>Technical Expertise</h2>
 
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<b>Artificial Intelligence</b><br/>
-<sub>Applied AI engineering · Large Language Models · AI-powered applications · Intelligent agents · AI-assisted workflows · Model integration</sub>
+<b>AI & Intelligent Systems</b><br/>
+<sub>Artificial Intelligence · Large Language Models · AI Integration · Intelligent Agents · AI-assisted Applications · Data Processing</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<b>Software Architecture</b><br/>
-<sub>System design · Backend engineering · RESTful APIs · Database architecture · Authentication and authorization · Multi-tenant systems</sub>
+<b>Software Engineering</b><br/>
+<sub>Software Architecture · Backend Development · REST APIs · Database Design · Authentication · Application Development</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<b>Security & Privacy</b><br/>
-<sub>Application security · Data protection · Cryptographic implementations · Access control · Secure processing · Privacy-focused architecture</sub>
+<b>Security & Systems</b><br/>
+<sub>Application Security · Cryptography · Data Protection · Access Control · Privacy-focused Development · System Integration</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<b>Full-Stack Engineering</b><br/>
-<sub>Web applications · Interactive dashboards · Business platforms · Document processing · Frontend engineering · Deployment</sub>
+<b>Full-Stack Development</b><br/>
+<sub>Web Development · Frontend Engineering · Backend Services · Dashboards · Business Applications · Deployment</sub>
 </td>
 </tr>
 </table>
 
+<h3>Technology Stack</h3>
+
+<p><b>Programming Languages</b></p>
 <p>
-<sub><b>PYTHON · JAVA · JAVASCRIPT · TYPESCRIPT · PHP · C · C++ · C# · RUST · SQL · HTML · CSS · REACT · NODE.JS · FASTAPI · ELECTRON · TAILWIND · MYSQL · SQLITE · SUPABASE · FIREBASE · OLLAMA · GIT · LINUX</b></sub>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,php,c,cpp,cs,rust" alt="Python, Java, JavaScript, TypeScript, PHP, C, C++, C Sharp and Rust"/>
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<p><b>Frontend & Application Development</b></p>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,electron" alt="HTML, CSS, React, Vite, Tailwind CSS and Electron"/>
+</p>
 
-<h2>Technology & Tools</h2>
+<p><b>Backend & Databases</b></p>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,sqlite,supabase,firebase" alt="Node.js, Express, FastAPI, MySQL, SQLite, Supabase and Firebase"/>
+</p>
 
-<table>
-<tr>
-<td width="25%" valign="top" align="center"><b>Languages</b><br/><sub>Python · Java · JavaScript · TypeScript · PHP · C · C++ · C# · Rust · SQL</sub></td>
-<td width="25%" valign="top" align="center"><b>Frontend</b><br/><sub>HTML · CSS · React · Tailwind CSS · Vite · Electron</sub></td>
-<td width="25%" valign="top" align="center"><b>Backend</b><br/><sub>Node.js · FastAPI · Express · REST APIs · Java Enterprise</sub></td>
-<td width="25%" valign="top" align="center"><b>Data & Infrastructure</b><br/><sub>MySQL · SQLite · Supabase · Firebase · Git · Linux · Ollama</sub></td>
-</tr>
-</table>
+<p><b>AI, Infrastructure & Development Tools</b></p>
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,ollama,linux,docker,git,github,vscode,idea" alt="PyTorch, TensorFlow, Ollama, Linux, Docker, Git, GitHub, Visual Studio Code and IntelliJ IDEA"/>
+</p>
+
+<p>
+<sub>My technology choices vary depending on project requirements, architectural considerations, and the problem being solved.</sub>
+</p>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 <h2>Neziora</h2>
 
 <p>
-<a href="https://neziora.com"><b>Neziora</b></a> is an independent technology brand focused on software engineering, intelligent systems, digital products, and practical technology solutions.
+<a href="https://neziora.com"><b>Neziora</b></a> is an independent technology brand and engineering initiative through which I explore, develop, and deliver software products, digital solutions, and technology projects.
 </p>
 
-<table>
-<tr>
-<td align="center" valign="top" width="25%">
-<a href="https://neziora.com/tools"><b>Tools Hub</b></a><br/>
-<sub>A collection of 31 browser-based utilities for documents, data, security, productivity, and regional use.</sub>
-</td>
-<td align="center" valign="top" width="25%">
-<a href="https://neziora.com/tools/ceb-bill-calculator"><b>Ceylon GridPulse</b></a><br/>
-<sub>Electricity tariff and solar net-metering calculation platform for Sri Lankan consumers.</sub>
-</td>
-<td align="center" valign="top" width="25%">
-<a href="https://neziora.com/tools/cheque-writer"><b>PayGuard & LankaQR</b></a><br/>
-<sub>Financial utility tools, cheque generation, and QR-related solutions.</sub>
-</td>
-<td align="center" valign="top" width="25%">
-<a href="https://neziora.com/forum"><b>Research Forum</b></a><br/>
-<sub>A technology and engineering discussion space for knowledge sharing and exploration.</sub>
-</td>
-</tr>
-</table>
+<p>
+Its broader direction encompasses software engineering, artificial intelligence, automation, digital innovation, and practical technology solutions. It represents an ongoing commitment to building useful technology and exploring new engineering possibilities.
+</p>
 
-<h3>Selected Products & Applications</h3>
+<h3>Selected Products & Projects</h3>
 
 <table>
 <tr>
 <td align="center" valign="top" width="33%">
 <a href="https://neziora-leadflow.netlify.app/"><b>Neziora LeadFlow</b></a><br/>
-<sub>Lead, quotation, and job management platform with private workspaces and role-based data access.</sub>
+<sub>Lead, quotation, and job management platform with private workspaces and structured business workflows.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://mindsprintlk.vercel.app/"><b>MindSprint</b></a><br/>
@@ -126,13 +118,13 @@ Beyond individual applications, I'm particularly interested in how artificial in
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://shield-platform.web.app/"><b>SecureShield</b></a><br/>
-<sub>Digital privacy and security platform focused on safer technology usage.</sub>
+<sub>Digital privacy and security platform.</sub>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top">
 <a href="https://crestlinegraphics.com/"><b>Crestline Graphics</b></a><br/>
-<sub>Agency web system with business presentation and client management capabilities.</sub>
+<sub>Agency web platform with client-facing management capabilities.</sub>
 </td>
 <td align="center" valign="top">
 <a href="https://github.com/uditha-manohara/ump-singlish"><b>UMP Singlish</b></a><br/>
@@ -140,38 +132,38 @@ Beyond individual applications, I'm particularly interested in how artificial in
 </td>
 <td align="center" valign="top">
 <a href="https://github.com/uditha-manohara/invoice-generator"><b>JustReceipt Pro</b></a><br/>
-<sub>Receipt generation application designed for straightforward document creation.</sub>
+<sub>Receipt generation application.</sub>
 </td>
 </tr>
 </table>
 
 <p>
-My ongoing engineering interests also include document intelligence, intelligent business workflows, hospitality management platforms, enterprise automation, and integrated software solutions.
+My other engineering interests include document intelligence, intelligent business workflows, hospitality management systems, enterprise software, and integrated automation solutions.
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<h2>Engineering Philosophy</h2>
+<h2>Engineering Principles</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<b>Problem-Driven Development</b><br/>
-<sub>Understanding real-world requirements before selecting technologies or designing solutions.</sub>
+<b>Problem-Solving</b><br/>
+<sub>Understanding real-world challenges and engineering solutions around actual requirements.</sub>
 </td>
 <td width="50%" valign="top">
-<b>Reliability & Maintainability</b><br/>
-<sub>Building predictable, maintainable systems with clear architecture and appropriate validation.</sub>
+<b>Reliability</b><br/>
+<sub>Developing maintainable systems with predictable behaviour and appropriate validation.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <b>Security & Privacy</b><br/>
-<sub>Considering data protection, secure access, and privacy throughout the engineering lifecycle.</sub>
+<sub>Prioritizing data protection, secure access, and responsible software design.</sub>
 </td>
 <td width="50%" valign="top">
-<b>Continuous Innovation</b><br/>
-<sub>Exploring emerging technologies and applying them where they provide meaningful value.</sub>
+<b>Continuous Improvement</b><br/>
+<sub>Exploring new technologies, improving engineering practices, and learning through implementation.</sub>
 </td>
 </tr>
 </table>
@@ -190,7 +182,7 @@ My ongoing engineering interests also include document intelligence, intelligent
 
 <h2>Contact</h2>
 
-<p><sub>For software engineering, AI systems, technology development, and professional collaboration.</sub></p>
+<p><sub>For software engineering, AI development, technology projects, and professional collaboration.</sub></p>
 
 <table>
 <tr><th></th><th align="center">Uditha Manohara Prasad</th><th align="center">Neziora</th></tr>
